@@ -771,42 +771,6 @@ p { max-width: 640px; }
   .stats-grid { gap: 0.5rem; }
 }
 
-/* --- Testimonials --- */
-.testimonials-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-}
-
-.testimonial-card {
-  background: rgba(255,255,255,0.05);
-  border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 16px;
-  padding: 2rem;
-}
-.testimonial-stars {
-  display: flex;
-  gap: 2px;
-  margin-bottom: 1rem;
-  color: var(--amber);
-}
-.testimonial-card blockquote {
-  font-size: 0.95rem;
-  line-height: 1.6;
-  margin-bottom: 1.25rem;
-  font-style: italic;
-  color: var(--sky-light);
-}
-.testimonial-author {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--white);
-}
-.testimonial-meta {
-  font-size: 0.8rem;
-  color: var(--sky);
-}
-
 /* --- Pricing Table (multi-aircraft) --- */
 .pricing-table {
   max-width: 480px;
@@ -1630,7 +1594,6 @@ p { max-width: 640px; }
   .ai-spotlight { grid-template-columns: 1fr; }
   .photo-spotlight { grid-template-columns: 1fr; gap: 2.5rem; }
   .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
-  .testimonials-grid { grid-template-columns: 1fr; }
   .about-story { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
 }
