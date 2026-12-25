@@ -1,65 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Core pages -->
   <url>
     <loc>https://aircraft-logs.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://aircraft-logs.com/pricing.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://aircraft-logs.com/about.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://aircraft-logs.com/contact.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <lastmod>2026-12-24</lastmod>
   </url>
-
-  <!-- Blog index -->
   <url>
     <loc>https://aircraft-logs.com/blog.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Blog posts -->
-  <url>
-    <loc>https://aircraft-logs.com/blog/understanding-airworthiness.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://aircraft-logs.com/blog/oil-change-logging.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://aircraft-logs.com/blog/paper-to-digital.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://aircraft-logs.com/blog/photo-backup-mode.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://aircraft-logs.com/blog/track-airworthiness-directives.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://aircraft-logs.com/blog/annual-inspection-logbook-entry.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://aircraft-logs.com/blog/annual-inspection-prep.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-07-09</lastmod>
   </url>
-
+  <url>
+    <loc>https://aircraft-logs.com/blog/track-airworthiness-directives.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://aircraft-logs.com/blog/oil-change-logging.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://aircraft-logs.com/blog/paper-to-digital.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://aircraft-logs.com/blog/photo-backup-mode.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://aircraft-logs.com/blog/understanding-airworthiness.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
 </urlset>

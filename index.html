@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aircraft Maintenance Logs & Logbook Tracker | Aircraft Logs</title>
-  <meta name="description" content="Digital aircraft maintenance logs, AD tracking, and component monitoring — all in one place. Built by an aircraft owner, for aircraft owners. 30-day free trial.">
+  <meta name="description" content="Photograph your logbook pages and AI fills in the entries for you to check. AD tracking, squawks and share links. $15/month per aircraft, 30-day free trial.">
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aircraft-logs.com/">
   <meta property="og:title" content="Aircraft Logs — Know Your Aircraft, Inside and Out">
-  <meta property="og:description" content="Track maintenance history, monitor AD status, and digitize paper logbooks — all in one place. Built by an aircraft owner, for aircraft owners. 30-day free trial.">
+  <meta property="og:description" content="Photograph your logbook pages and AI fills in the entries for you to check. Track ADs, components and squawks, and share a read-only record with your mechanic or buyer. 30-day free trial.">
   <meta property="og:image" content="https://aircraft-logs.com/images/dashboard.png">
   <meta property="og:site_name" content="Aircraft Logs">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Aircraft Logs — Know Your Aircraft, Inside and Out">
-  <meta name="twitter:description" content="Track maintenance history, monitor AD status, and digitize paper logbooks — all in one place. Built by an aircraft owner, for aircraft owners.">
+  <meta name="twitter:description" content="Photograph your logbook pages and AI fills in the entries for you to check. AD tracking, squawks and share links for aircraft owners.">
   <meta name="twitter:image" content="https://aircraft-logs.com/images/dashboard.png">
 
   <!-- Canonical -->
@@ -32,7 +32,17 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Aircraft Logs",
-    "description": "Aircraft maintenance tracking. Track maintenance history, monitor AD status, and digitize paper logbooks — all in one place.",
+    "description": "Aircraft maintenance records for aircraft owners. Photograph your logbook pages and AI fills in the entries for you to check. Track ADs, components, squawks and Form 337s, and share a read-only record with a mechanic or buyer.",
+    "featureList": [
+      "AI fills in logbook entries from photos or scans of logbook pages, for the owner to check",
+      "Airworthiness Directive (AD) tracking with FAA data",
+      "Component and time-since-overhaul tracking",
+      "Squawk (discrepancy) list",
+      "Read-only share links for mechanics and buyers",
+      "Form 337 storage and an airworthiness report for checkrides and pre-buys",
+      "Plain-English questions about the aircraft's records",
+      "Download a full backup of your records anytime"
+    ],
     "url": "https://aircraft-logs.com",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
@@ -45,7 +55,8 @@
         "price": "15.00",
         "priceCurrency": "USD",
         "unitText": "per aircraft per month"
-      }
+      },
+      "description": "Billed monthly. 30-day free trial. Includes 10 GB of document storage per aircraft; extra storage $1 per GB per month."
     },
     "provider": {
       "@type": "Organization",
@@ -116,7 +127,7 @@
         </div>
         <h1>Your aircraft records,<br><em>finally organized</em></h1>
         <p class="hero-subtitle">
-          Track maintenance history, monitor AD status, and digitize your logbooks — all in one secure platform built for aircraft owners.
+          Photograph your logbook pages and AI fills in the entries for you to check. Then track ADs, components and squawks, and share the whole record with your mechanic or a buyer.
         </p>
         <div class="hero-actions">
           <a href="https://app.aircraft-logs.com/users/sign_up" class="btn-primary">
@@ -193,39 +204,57 @@
 
       <div class="features-grid">
         <div class="feature-card">
+          <div class="feature-icon navy">📷</div>
+          <h3>AI Fills In Your Entries</h3>
+          <p>Photograph a logbook page, work order, or invoice. AI reads it and fills in the date, times, mechanic, description, and any ADs it cites, for you to check before saving. A page with several entries becomes several entries.</p>
+        </div>
+
+        <div class="feature-card">
           <div class="feature-icon amber">📋</div>
           <h3>Digital Logbooks</h3>
-          <p>Log maintenance entries with full details — tach time, hobbs, mechanic info, costs, and work descriptions. Everything searchable instantly.</p>
+          <p>Log maintenance entries with full details — tach time, hobbs, mechanic info, costs, and work descriptions. Every entry and every uploaded page is searchable. Add your own fields too, like a checkbox for an FAA check that then tracks when it's next due.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon blue">📡</div>
-          <h3>AD Status Tracking</h3>
-          <p>Import ADs directly from the FAA database. Monitor status by calendar time, flight hours, or both. See what's due at a glance.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon green">🤖</div>
-          <h3>Instant Answers</h3>
-          <p>Ask any question about your aircraft in plain English. "When is the next oil change due?" or "Show the last annual inspection." Get an answer in seconds, no digging required.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon navy">📷</div>
-          <h3>Photo Backup & OCR Scanning</h3>
-          <p>Just want your logbooks backed up? Switch to Photo Mode — log entries with a date and a photo in seconds. OCR then extracts the text, turning decades of paper records into searchable digital data.</p>
+          <h3>AD Tracking</h3>
+          <p>Pull the ADs that may apply to your aircraft from FAA data, mark the ones that don't, and track recurring ADs by calendar time, flight hours, or both. See what's coming due at a glance.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon amber">🔧</div>
           <h3>Component Tracking</h3>
-          <p>Track every component on your aircraft — engines, props, magnetos, filters. Monitor time since overhaul and TBO limits.</p>
+          <p>Track engines, props, magnetos, and other parts. Monitor time since overhaul against TBO and life limits.</p>
         </div>
 
         <div class="feature-card">
-          <div class="feature-icon blue">🔒</div>
-          <h3>Secure Cloud Storage</h3>
-          <p>Your data is encrypted, backed up daily, and always accessible. Export everything anytime — your records are always yours.</p>
+          <div class="feature-icon green">⚠️</div>
+          <h3>Squawks</h3>
+          <p>Write down discrepancies as you find them — a sticky latch, a radio that cuts out — so nothing is forgotten before the next shop visit. Clear each one when it's fixed.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon navy">🔗</div>
+          <h3>Share With Your Mechanic or Buyer</h3>
+          <p>Send a link to a read-only view of an aircraft's records. The person you share with doesn't need an account and can't change anything. Turn the link off whenever you like.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon blue">📄</div>
+          <h3>Form 337s & Airworthiness Report</h3>
+          <p>Keep major repair and alteration forms with the airframe. Print a one-page summary of time, inspections, ADs, and 337s for a checkride, pre-buy, or a talk with your mechanic.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon green">🤖</div>
+          <h3>Ask in Plain English</h3>
+          <p>"When was the last oil change?" or "Show the last annual inspection." Get an answer from your own records in seconds, no digging required.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon amber">🔒</div>
+          <h3>Backed Up, and Yours</h3>
+          <p>Encrypted connections and automatic daily backups. Download a full backup of your records anytime, or have one emailed to you every week.</p>
         </div>
       </div>
     </div>
@@ -264,7 +293,7 @@
           <div class="eyebrow">Plain English Search</div>
           <h3>Talk to your logbooks</h3>
           <p>No more digging through pages. Ask Aircraft Logs anything about your aircraft in plain English and get instant answers.</p>
-          <p>Our AI understands aviation context — it knows what an annual is, how oil change intervals work, and what AD tracking involves.</p>
+          <p>It understands aviation context — what an annual is, how oil change intervals work, and what AD tracking involves — and answers from your own records. It never decides whether your aircraft is airworthy; that stays with you and your mechanic.</p>
 
           <ul class="ai-features-list">
             <li>
@@ -281,7 +310,7 @@
             </li>
             <li>
               <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              Scan paper logs — digitized automatically
+              Fill in entries from a photo of a logbook page
             </li>
           </ul>
         </div>
@@ -294,10 +323,10 @@
     <div class="container">
       <div class="photo-spotlight">
         <div class="photo-spotlight-content">
-          <div class="eyebrow">Photo Backup Mode</div>
-          <h3>Back up decades of paper records in an afternoon</h3>
-          <p>Just snap and tap. Switch to Photo Backup Mode and every logbook entry requires only two things: a date and a photo. No typing, no transcription, no friction.</p>
-          <p>OCR runs automatically on every photo, extracting text and building a searchable index in the background. You can always add full details later — or never. The photo is the record.</p>
+          <div class="eyebrow">From Paper to Records</div>
+          <h3>Get decades of paper logbooks into your records</h3>
+          <p>Turn on <strong>Image upload only</strong> and each entry needs just two things: a date and a photo of the page. No typing. The text on every photo is read automatically, so every page becomes searchable.</p>
+          <p>When you want the details, let AI fill them in: it reads the page and fills in the entry for you to check. Or leave the photo as the record and add details later.</p>
           <ul class="ai-features-list photo-features-list">
             <li>
               <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -305,23 +334,23 @@
             </li>
             <li>
               <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              OCR extracts text automatically in the background
+              The text on every page is read and made searchable
             </li>
             <li>
               <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              Expand any entry to add full details, anytime
+              AI fills in the details from the page, for you to check
             </li>
             <li>
               <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              Photograph an entire logbook in 20–30 minutes
+              Turn the full form back on for any entry, anytime
             </li>
           </ul>
-          <a href="blog/photo-backup-mode.html" class="btn-secondary photo-spotlight-link">Learn How Photo Backup Mode Works →</a>
+          <a href="blog/photo-backup-mode.html" class="btn-secondary photo-spotlight-link">How to Back Up Your Logbooks Fast →</a>
         </div>
         <div class="photo-spotlight-demo">
           <div class="photo-demo-card">
             <div class="photo-demo-header">
-              <span class="photo-demo-badge">📷 Photo Backup Mode</span>
+              <span class="photo-demo-badge">📷 Image upload only</span>
             </div>
             <div class="photo-demo-field">
               <label>Date</label>
@@ -335,7 +364,7 @@
               </div>
             </div>
             <button class="photo-demo-btn">Save Entry</button>
-            <div class="photo-demo-note">That's it. OCR runs automatically.</div>
+            <div class="photo-demo-note">That's it. The page is read and made searchable.</div>
           </div>
         </div>
       </div>
@@ -348,24 +377,24 @@
       <div class="section-header">
         <div class="eyebrow">How It Works</div>
         <h2>Up and running in minutes</h2>
-        <p>Aircraft Logs automatically sets up your aircraft with FAA data — you just start logging.</p>
+        <p>Aircraft Logs sets up your aircraft from FAA data — you just start logging.</p>
       </div>
 
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-number">1</div>
           <h3>Create your account</h3>
-          <p>Sign up, enter your N-number, and Aircraft Logs automatically imports your aircraft data and applicable ADs from the FAA database.</p>
+          <p>Sign up and enter your N-number. Aircraft Logs fills in the make, model, year and serial number from the FAA registry and can pull in the ADs that may apply, for you to review.</p>
         </div>
         <div class="step-card">
           <div class="step-number">2</div>
           <h3>Add your records</h3>
-          <p>Switch to Photo Backup Mode to capture pages with just a date and a photo — fastest way to get years of paper logs backed up. Or type entries manually, let AI scan your documents, or dictate in plain English.</p>
+          <p>Photograph your logbook pages and let AI fill in the entries for you to check. Or save pages with just a date and a photo, type entries yourself, or ask the assistant to create one in plain English.</p>
         </div>
         <div class="step-card">
           <div class="step-number">3</div>
           <h3>Stay organized</h3>
-          <p>Aircraft Logs tracks your AD status, calculates due dates, and keeps everything organized for annuals, pre-buys, and resale.</p>
+          <p>Aircraft Logs tracks ADs, components and squawks, shows what's coming due, and keeps everything ready for annuals, pre-buys, and resale.</p>
         </div>
       </div>
     </div>
@@ -401,11 +430,15 @@
         <ul class="pricing-features">
           <li>
             <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Unlimited storage
+            10 GB document storage per aircraft ($1/GB/month beyond)
           </li>
           <li>
             <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             100 AI chat messages / month
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            25 AI-filled entries from documents / month
           </li>
           <li>
             <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -417,11 +450,15 @@
           </li>
           <li>
             <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Component & hours tracking
+            Component, hours & squawk tracking
           </li>
           <li>
             <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Data export anytime
+            Share links, Form 337s & airworthiness report
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download a full backup anytime
           </li>
           <li>
             <svg viewBox="0 0 20 20" fill="none"><path d="M16 5L7.75 13.25L4 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -452,7 +489,7 @@
             <svg viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           </button>
           <div class="faq-answer">
-            <p>Absolutely. Your data is protected with bank-level encryption, stored on secure cloud servers, and backed up daily. Only you can access your records — we never share, sell, or give access to your data to anyone.</p>
+            <p>Your connection to Aircraft Logs is always encrypted, and your records are backed up automatically every day, with each backup kept for 30 days. We never sell your data or give it to anyone. You can also download your own backup anytime.</p>
           </div>
         </div>
 
@@ -462,7 +499,7 @@
             <svg viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           </button>
           <div class="faq-answer">
-            <p>Yes! You can scan or photograph your paper logbook pages and they'll be automatically extracted into searchable digital records. You can also manually type entries or upload PDFs.</p>
+            <p>Yes. Photograph or scan each page (an image or PDF) and attach it to an entry. The text is read so the page is searchable, and AI can fill in the entry from it for you to check — including one entry for each dated entry on the page. You can also save pages with just a date and a photo, or type entries yourself.</p>
           </div>
         </div>
 
@@ -472,7 +509,7 @@
             <svg viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           </button>
           <div class="faq-answer">
-            <p>Your data is always yours. You can export all your records anytime, and we'll never hold your data hostage. If you cancel, your subscription runs through the end of your billing period.</p>
+            <p>Your access continues to the end of the period you paid for. After that, your data is deleted, so download a backup first: <strong>Extract</strong> in your profile menu downloads all your records, with download links for your documents.</p>
           </div>
         </div>
 
@@ -482,7 +519,7 @@
             <svg viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           </button>
           <div class="faq-answer">
-            <p>When you add your aircraft, Aircraft Logs automatically imports applicable Airworthiness Directives from the FAA database. You set compliance dates and intervals, and Aircraft Logs shows you the status of each AD — by calendar time, flight hours, or both. Final compliance determinations are always the responsibility of the aircraft owner and their A&P mechanic.</p>
+            <p>When you add your aircraft, Aircraft Logs can pull in the Airworthiness Directives that may apply to its make, model and serial number from FAA data. You mark the ones that don't apply, record compliance, and Aircraft Logs shows when recurring ADs come due — by calendar time, flight hours, or both. Final compliance determinations are always the responsibility of the aircraft owner and their A&amp;P mechanic.</p>
           </div>
         </div>
 
@@ -502,7 +539,37 @@
             <svg viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           </button>
           <div class="faq-answer">
-            <p>Only you. Aircraft Logs is designed with privacy first. We do not share, sell, or provide access to your maintenance records to anyone. Your data is your data, period.</p>
+            <p>Only you, unless you share an aircraft. A share link gives the people you choose — a mechanic, a buyer — a read-only view of that one aircraft, and you can turn it off anytime. We never sell your records or give them to anyone else.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Does Aircraft Logs tell me whether my aircraft is airworthy?
+            <svg viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>No. Aircraft Logs organizes your records and shows what is coming due, and its AI helps you find and enter information. Deciding whether an aircraft or part is airworthy is always the job of the owner and their mechanic.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How much storage do I get?
+            <svg viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Each aircraft includes 10 GB for uploaded documents and photos, which is plenty for most logbook collections. Beyond that, storage is $1 per GB per month.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I share my records with my mechanic or a buyer?
+            <svg viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Create a share link for an aircraft and send it. They see a read-only view of its records without needing an account, and you can turn the link off anytime.</p>
           </div>
         </div>
       </div>

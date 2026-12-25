@@ -7,8 +7,14 @@ Marketing website for [Aircraft-Logs.com](https://aircraft-logs.com) — AI-powe
 - **index.html** — Landing page (hero, features, AI spotlight, pricing, FAQ)
 - **pricing.html** — Detailed pricing with FAQ
 - **about.html** — Jim's story and company values
-- **blog.html** — Blog index (placeholder posts for SEO structure)
+- **blog.html** — Blog index; posts are in `blog/`
 - **contact.html** — Contact form and info
+- **404.html** — Shown by GitHub Pages for any missing URL. Forwards old app URLs (e.g. `/faa_ads/611`, from when the app ran on this domain) to `app.aircraft-logs.com`
+- **llms.txt** — Plain-text product summary for AI assistants
+- **sitemap.xml** — Every page with its `lastmod` date. Add new pages here and update `lastmod` when a page changes
+- **`<key>.txt` + `.github/workflows/indexnow.yml`** — IndexNow: after each push to `main`, changed pages are sent to Bing and other IndexNow search engines. The key file must stay at the site root
+
+Feature claims, prices and limits must match the app and its user manual (`MainLog/doc/user-manual`).
 
 ## Hosting
 

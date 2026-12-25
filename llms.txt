@@ -1,0 +1,37 @@
+# Aircraft Logs
+
+> Aircraft Logs (aircraft-logs.com) is web-based maintenance record software for aircraft owners and operators. Photograph your logbook pages and AI fills in the entries for you to check. It also tracks Airworthiness Directives (ADs), components and squawks, and lets owners share a read-only view of an aircraft's records with a mechanic or buyer. $15 per aircraft per month, 30-day free trial.
+
+Aircraft Logs is built by a pilot and aircraft owner, for owners and operators of any aircraft with an FAA registration (N-number). It is decision support only: it never declares an aircraft or part airworthy. That is always the job of the owner and their mechanic.
+
+## Features
+
+- AI fill-in: attach a photo or scan of a logbook page, work order or invoice, and AI fills in the entry (date, tach, hobbs, mechanic, description, ADs cited) for the owner to check before saving. A page with several dated entries can become several entries.
+- Image upload only: save an entry with just a date and a photo; the text is read (OCR) so every page is searchable.
+- Digital logbooks with tach, hobbs, mechanic, cost and work details, plus custom fields, including checkboxes that track when an FAA check is next due.
+- AD tracking: ADs that may apply are pulled from FAA data for the owner to review; recurring ADs are tracked by calendar time, flight hours, or both.
+- Component tracking, including time since overhaul against TBO and life limits.
+- Squawks: a list of discrepancies to fix, cleared when fixed.
+- Share links: a read-only view of one aircraft's records, no account needed, can be revoked anytime.
+- Form 337 storage and a one-page airworthiness report for checkrides and pre-buys.
+- Plain-English questions about the aircraft's records ("When was the last oil change?").
+- Backups: automatic daily backups kept for 30 days; owners can download a full backup of their records anytime.
+
+## Pricing
+
+- $15 per aircraft per month, billed monthly; every feature included.
+- 30-day free trial.
+- 10 GB of document storage per aircraft; additional storage $1 per GB per month.
+- Monthly allowances per account: 100 AI chat messages, 50 OCR scans, 25 AI-filled entries from documents.
+- Introductory offer: 50% off for the first 50 customers with code INTRO.
+
+## Links
+
+- [Home](https://aircraft-logs.com/)
+- [Pricing](https://aircraft-logs.com/pricing.html)
+- [About](https://aircraft-logs.com/about.html)
+- [Blog](https://aircraft-logs.com/blog.html)
+- [Contact](https://aircraft-logs.com/contact.html)
+- [Sign up for the free trial](https://app.aircraft-logs.com/users/sign_up)
+- [FAA Airworthiness Directive lookup](https://app.aircraft-logs.com/faa_ads)
+- [Release notes](https://app.aircraft-logs.com/blog)

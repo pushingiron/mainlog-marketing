@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — Aircraft Logs</title>
+  <meta name="robots" content="noindex">
+
+  <!--
+    GitHub Pages serves this page for any missing URL (GEE-263).
+    The app used to run on aircraft-logs.com before it moved to app.aircraft-logs.com,
+    and old links such as /faa_ads/611 still arrive here. Forward those to the same
+    path on the app. Anything else shows the "not found" page below.
+  -->
+  <script>
+    (function () {
+      var path = window.location.pathname;
+      var appPaths = /^\/(faa_ads|faa_ad_results|users|aircrafts|help|help_items|terms|terms_of_service|password_resets|release_notes)(\/|$)/;
+      var marketingPaths = { '/home': '/', '/home/': '/', '/blog': '/blog.html', '/blog/': '/blog.html' };
+
+      if (appPaths.test(path)) {
+        window.location.replace('https://app.aircraft-logs.com' + path + window.location.search + window.location.hash);
+      } else if (marketingPaths[path]) {
+        window.location.replace(marketingPaths[path]);
+      }
+    })();
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'><rect width='28' height='28' rx='6' fill='%23D4883A'/><path d='M14 5L9 13H13V23L19 15H15V5Z' fill='white' opacity='0.9'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="6" fill="currentColor"/><path d="M14 5L9 13H13V23L19 15H15V5Z" fill="white" opacity="0.9"/></svg><span>Aircraft Logs</span></a>
+      <div class="nav-links"><a href="/#features">Features</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/blog.html">Blog</a><a href="/contact.html">Contact</a></div>
+      <div class="nav-actions"><a href="https://app.aircraft-logs.com/users/sign_in" class="btn-ghost">Sign In</a><a href="https://app.aircraft-logs.com/users/sign_up" class="btn-primary">Start Free Trial</a></div>
+      <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav-mobile" id="mobileMenu"><a href="/#features">Features</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/blog.html">Blog</a><a href="/contact.html">Contact</a><a href="https://app.aircraft-logs.com/users/sign_in">Sign In</a><a href="https://app.aircraft-logs.com/users/sign_up" class="btn-primary">Start Free Trial</a></div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="eyebrow">Page not found</div>
+      <h1>We couldn't find that page</h1>
+      <p>It may have moved, or the link may be out of date. Looking for an Airworthiness Directive? AD pages are now at <a href="https://app.aircraft-logs.com/faa_ads">app.aircraft-logs.com</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+      <a href="/" class="btn-primary">Go to the home page</a>
+      <p style="margin-top:1.5rem;"><a href="/pricing.html">Pricing</a> &nbsp;·&nbsp; <a href="/blog.html">Blog</a> &nbsp;·&nbsp; <a href="/contact.html">Contact</a> &nbsp;·&nbsp; <a href="https://app.aircraft-logs.com/users/sign_in">Sign in</a></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom"><span>&copy; 2026 Aircraft-Logs.com. All rights reserved.</span><span>Made with ✈️ in the USA</span></div>
+    </div>
+  </footer>
+  <script src="/main.js"></script>
+</body>
+</html>
