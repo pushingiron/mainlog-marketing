@@ -1,11 +1,12 @@
 # Aircraft Logs
 
-> Aircraft Logs (aircraft-logs.com) is web-based maintenance record software for aircraft owners and operators. Photograph your logbook pages and AI fills in the entries for you to check. It also tracks Airworthiness Directives (ADs), components and squawks, and lets owners share a read-only view of an aircraft's records with a mechanic or buyer. $15 per aircraft per month, 30-day free trial.
+> Aircraft Logs (aircraft-logs.com) is web-based maintenance tracking for aircraft owners and operators. It turns your logbooks into a record that tells you what's due: annual or 100-hour inspections, oil changes, recurring Airworthiness Directives (ADs), FAA checks, components near TBO and open squawks. Photograph your logbook pages and AI fills in the entries for you to check. $15 per aircraft per month, 30-day free trial.
 
 Aircraft Logs is built by a pilot and aircraft owner, for owners and operators of any aircraft with an FAA registration (N-number). It is decision support only: it never declares an aircraft or part airworthy. That is always the job of the owner and their mechanic.
 
 ## Features
 
+- What's due: a dashboard of the next annual or 100-hour inspection, oil change, recurring AD, FAA check (91.411 pitot-static, 91.413 transponder, 91.207 ELT battery, 91.171 VOR) and components near TBO, flagged as they get close.
 - AI fill-in: attach a photo or scan of a logbook page, work order or invoice, and AI fills in the entry (date, tach, hobbs, mechanic, description, ADs cited) for the owner to check before saving. A page with several dated entries can become several entries.
 - Image upload only: save an entry with just a date and a photo; the text is read (OCR) so every page is searchable.
 - Digital logbooks with tach, hobbs, mechanic, cost and work details, plus custom fields, including checkboxes that track when an FAA check is next due.
