@@ -4,6 +4,18 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
+  // --- Analytics: count clicks through to sign-up (GEE-283) ---
+  // GA4 sends events with sendBeacon, so the hit survives the navigation.
+  document.querySelectorAll('a[href^="https://app.aircraft-logs.com/users/sign_up"]').forEach((link) => {
+    link.addEventListener('click', () => {
+      if (typeof window.gtag !== 'function') return;
+      window.gtag('event', 'sign_up_click', {
+        link_text: link.textContent.trim().replace(/\s+/g, ' ').slice(0, 100),
+        page_path: window.location.pathname
+      });
+    });
+  });
+
   // --- Announcement bar dismiss ---
   const announcement = document.getElementById('announcementBar');
   const announceClose = document.getElementById('announcementClose');
