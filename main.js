@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const typingEl = document.querySelector('.ai-typing');
   if (typingEl) {
     const messages = [
-      'Show the last oil change for N9069P',
+      'Show the last oil change for N12345',
       'When is the next annual due?',
       'Find maintenance about fuel pump',
       'Add engine oil filter to N12345'
